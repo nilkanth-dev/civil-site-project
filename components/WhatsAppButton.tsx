@@ -7,7 +7,7 @@ export default function WhatsAppButton() {
     const [showTooltip, setShowTooltip] = useState(false);
 
     // Your WhatsApp number (replace with actual number)
-    const phoneNumber = '919876543210'; // Format: country code + number (no + or spaces)
+    const phoneNumber = '+9199874464689'; // Format: country code + number (no + or spaces)
     const message = 'Hello! I am interested in your construction services.';
 
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
